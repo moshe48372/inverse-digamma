@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "An explicit formula for the inverse digamma function"
+authors:
+  - family-names: "Barak"
+    given-names: "Moshe"
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+    affiliation: "Independent"
+doi: "10.5281/zenodo.25610476"
+version: "v1"
+date-released: "2026-12-24"
+url: "https://github.com/moshe48372/inverse-digamma"
+license: CC-BY-4.0
+keywords:
+  - digamma function
+  - inverse digamma
+  - rational approximation
+  - AAA algorithm
+  - Dirichlet distribution
+  - maximum likelihood
